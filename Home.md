@@ -7,6 +7,7 @@ Por el momento solo hemos tenido una reunion, por lo tanto no es necesario tener
 
 
 [Recursos](Recursos)
+
 Introducción:
 Centro medico Medicalcenter se posiciona como un referente integral de servicios de salud y bienestar en su comunidad. Con una visión orientada hacia la innovación y la mejora continua, se ha propuesto el desarrollo de una aplicación móvil que potencie su alcance y eficiencia en la prestación de servicios. Esta aplicación surge como una herramienta estratégica que no solo facilitará la interacción con sus usuarios, sino que también optimizará la gestión interna de sus operaciones.
 
