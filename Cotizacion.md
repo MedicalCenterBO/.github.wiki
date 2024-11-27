@@ -11,6 +11,9 @@ La aplicación tiene como objetivo principal ofrecer una plataforma integral que
 ## Funciones clave de MedicalCenter App:
 
 1. **Laboratorio en línea:**  
+
+![image](https://github.com/user-attachments/assets/b9909fc4-2e50-4693-a7ec-6d7084cbb187)
+
    - Solicitud de análisis clínicos directamente desde la app.  
    - Notificaciones sobre el estado de los exámenes (en proceso, finalizados).  
    - Acceso rápido y seguro a los resultados con gráficos y explicaciones para facilitar su comprensión.  
