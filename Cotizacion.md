@@ -38,8 +38,6 @@ La aplicación tiene como objetivo principal ofrecer una plataforma integral que
 
 ## Tiempos
 
-# Plan de Tiempos para Desarrollo, Pruebas y Puesta en Marcha de MedicalCenter App
-
 El desarrollo de **MedicalCenter App** estará dividido en fases estratégicas para garantizar una implementación eficiente, minimizando riesgos y optimizando recursos. A continuación, se presenta una propuesta de tiempos con objetivos específicos para cada etapa:
 
 ## 1. **Fase de Planificación y Análisis** (2 semanas)
