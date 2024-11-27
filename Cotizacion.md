@@ -1,10 +1,11 @@
 # Introduccion
 
+![Logo CMC CLINICA 1 (1)](https://github.com/user-attachments/assets/6a2e5549-6fd6-446c-892a-fdc6f66c79fc)
+
 En la era de la digitalización, la gestión eficiente de servicios de salud se ha convertido en una necesidad crucial para mejorar la experiencia de pacientes y profesionales médicos. **MedicalCenter App** surge como una solución innovadora, diseñada específicamente para facilitar el acceso a servicios de laboratorio clínico en línea y la consulta de fichas médicas desde cualquier lugar.
 
 La aplicación tiene como objetivo principal ofrecer una plataforma integral que permita a los usuarios gestionar sus análisis clínicos, recibir resultados de laboratorio de forma rápida y segura, y consultar sus historiales médicos en tiempo real. Además, busca optimizar la comunicación entre laboratorios y pacientes, reduciendo tiempos de espera, minimizando errores humanos y promoviendo una atención médica más personalizada.
 
-![Logo CMC CLINICA 1 (1)](https://github.com/user-attachments/assets/6a2e5549-6fd6-446c-892a-fdc6f66c79fc)
 
 ## Funciones clave de MedicalCenter App:
 
