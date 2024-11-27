@@ -52,6 +52,8 @@ El desarrollo de **MedicalCenter App** estará dividido en fases estratégicas p
 | Lanzamiento Oficial       | 1 semana     | 2000 $us.    |
 | Mantenimiento Continuo & servidores | Mensual   | 400 $us.    |
 
+### El precio total seria de:
+
 | **Descripcion** |**Tiempo** |**Precio** 
 |---------------------------|--------------|--------------|
 | Desarrollo de la solucion | 13 semanas   |  10000 $us.  |
