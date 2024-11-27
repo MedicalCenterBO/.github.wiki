@@ -1,4 +1,5 @@
 https://github.com/user-attachments/assets/cb72682b-ca54-490f-828f-6ab64901c7ac
+
 Por el momento solo hemos tenido una reunion, por lo tanto no es necesario tener un menu de reuniones, temporalmente colocare un video random de youtube hasta completar las tareas.
 
 - [ ] Conseguir el video de la primer reunion
