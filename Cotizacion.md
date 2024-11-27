@@ -26,6 +26,11 @@ La aplicación tiene como objetivo principal ofrecer una plataforma integral que
    - Reserva y programación de citas para recolección de muestras o consultas.  
    - Recordatorios automáticos para garantizar la puntualidad.  
 
+4. **Pagos por QR**
+
+
+![image](https://github.com/user-attachments/assets/826dcaba-aed3-4ca0-8d51-a41715e671f1)
+
 
 ## Tentativa de pantalla de inicio.
 
