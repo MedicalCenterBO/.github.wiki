@@ -36,6 +36,9 @@ La aplicación tiene como objetivo principal ofrecer una plataforma integral que
 
 ![image](https://github.com/user-attachments/assets/4107be1e-8c0b-4ae9-832d-c41fed13a306)
 
+## Tiempos
+
+
 
 Con **MedicalCenter App**, buscamos empoderar a los pacientes al brindarles un control total sobre sus datos médicos y simplificar el acceso a servicios de salud de calidad. Nuestra visión es posicionarnos como un aliado estratégico en la modernización de los laboratorios clínicos y en la mejora de la atención médica en la región.
 
