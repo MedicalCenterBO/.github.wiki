@@ -41,15 +41,16 @@ La aplicación tiene como objetivo principal ofrecer una plataforma integral que
 El desarrollo de **MedicalCenter App** estará dividido en fases estratégicas para garantizar una implementación eficiente, minimizando riesgos y optimizando recursos. A continuación, se presenta una propuesta de tiempos con objetivos específicos para cada etapa:
 
 ### **Resumen de Tiempos**
-| **Fase**                  | **Duración** |
-|---------------------------|--------------|
-| Planificación y Análisis  | 2 semanas    |
-| Diseño de la Interfaz     | 3 semanas    |
-| Desarrollo                | 10 semanas   |
-| Pruebas                  | 4 semanas    |
-| Implementación Piloto     | 2 semanas    |
-| Lanzamiento Oficial       | 1 semana     |
-| Mantenimiento Continuo    | Indefinido   |
+| **Fase**                  | **Duración** |**Precio** |
+|---------------------------|--------------|--------------|
+| Planificación y Análisis  | 2 semanas    | 1000 $us.    |
+| Diseño de la Interfaz     | 2 semanas    |              |
+| Desarrollo Etapa 1        | 3 semanas    | 2500 $us.    |
+| Desarrollo Etapa 2        | 3 semanas    | 2500 $us.    |
+| Pruebas                   | 1 semanas    |              |
+| Implementación Piloto     | 1 semanas    | 2000 $us.    |
+| Lanzamiento Oficial       | 1 semana     | 2000 $us.    |
+| Mantenimiento Continuo & servidores | Mensual   | 400 $us.    |
 
 ---
 
