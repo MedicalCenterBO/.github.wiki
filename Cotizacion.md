@@ -40,61 +40,6 @@ La aplicación tiene como objetivo principal ofrecer una plataforma integral que
 
 El desarrollo de **MedicalCenter App** estará dividido en fases estratégicas para garantizar una implementación eficiente, minimizando riesgos y optimizando recursos. A continuación, se presenta una propuesta de tiempos con objetivos específicos para cada etapa:
 
-## 1. **Fase de Planificación y Análisis** (2 semanas)
-   - **Duración:** 2 semanas.
-   - **Objetivos:**
-     - Definir los requerimientos funcionales y no funcionales de la aplicación.
-     - Crear un documento de especificaciones técnicas.
-     - Diseñar diagramas de arquitectura y flujo de usuarios.
-
-## 2. **Fase de Diseño de la Interfaz** (3 semanas)
-   - **Duración:** 3 semanas.
-   - **Objetivos:**
-     - Diseñar la interfaz gráfica (UI) en herramientas como Figma o Adobe XD.
-     - Validar la experiencia del usuario (UX) mediante prototipos interactivos.
-     - Obtener retroalimentación de stakeholders para ajustar detalles.
-
-## 3. **Fase de Desarrollo** (10 semanas)
-   - **Duración:** 10 semanas.
-   - **División por módulos:**
-     1. **Semana 1-3:** Desarrollo del módulo de laboratorio en línea.
-     2. **Semana 4-6:** Desarrollo del módulo de consulta de fichas médicas.
-     3. **Semana 7-8:** Implementación de notificaciones y recordatorios.
-     4. **Semana 9-10:** Integración de módulos, pruebas unitarias y refactorización del código.
-   - **Tecnologías utilizadas:** React Native, Node.js, Oracle DB, Firebase (para notificaciones).
-
-## 4. **Fase de Pruebas** (4 semanas)
-   - **Duración:** 4 semanas.
-   - **Tipos de pruebas:**
-     1. **Pruebas unitarias**: Validar cada módulo por separado.
-     2. **Pruebas de integración**: Garantizar la comunicación correcta entre los módulos.
-     3. **Pruebas de estrés**: Evaluar el rendimiento bajo alta carga de usuarios.
-     4. **Pruebas de aceptación del usuario (UAT)**: Realizadas por un grupo de usuarios piloto.
-   - **Resultado esperado:** Un informe detallado de errores encontrados y corregidos.
-
-## 5. **Fase de Implementación Piloto** (2 semanas)
-   - **Duración:** 2 semanas.
-   - **Objetivos:**
-     - Lanzamiento controlado para un grupo limitado de laboratorios y usuarios.
-     - Monitoreo constante para identificar problemas en un entorno real.
-     - Recopilación de feedback para ajustes finales.
-
-## 6. **Lanzamiento Oficial** (1 semana)
-   - **Duración:** 1 semana.
-   - **Actividades clave:**
-     - Despliegue en tiendas de aplicaciones (Google Play y App Store).
-     - Campaña de lanzamiento y comunicación para usuarios finales.
-     - Configuración de soporte técnico y atención al cliente.
-
-## 7. **Mantenimiento y Mejoras Continuas** (Continuo)
-   - **Duración:** Indefinido.
-   - **Actividades:**
-     - Resolución de errores reportados post-lanzamiento.
-     - Incorporación de nuevas funcionalidades según las necesidades de los usuarios.
-     - Optimización de rendimiento y actualizaciones tecnológicas.
-
----
-
 ### **Resumen de Tiempos**
 | **Fase**                  | **Duración** |
 |---------------------------|--------------|
