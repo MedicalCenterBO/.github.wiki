@@ -26,6 +26,12 @@ La aplicación tiene como objetivo principal ofrecer una plataforma integral que
    - Reserva y programación de citas para recolección de muestras o consultas.  
    - Recordatorios automáticos para garantizar la puntualidad.  
 
+
+## Tentativa de pantalla de inicio.
+
+![image](https://github.com/user-attachments/assets/4107be1e-8c0b-4ae9-832d-c41fed13a306)
+
+
 Con **MedicalCenter App**, buscamos empoderar a los pacientes al brindarles un control total sobre sus datos médicos y simplificar el acceso a servicios de salud de calidad. Nuestra visión es posicionarnos como un aliado estratégico en la modernización de los laboratorios clínicos y en la mejora de la atención médica en la región.
 
 ![Logo CMC CLINICA 1 (1)](https://github.com/user-attachments/assets/6a2e5549-6fd6-446c-892a-fdc6f66c79fc)
