@@ -4,6 +4,8 @@ En la era de la digitalización, la gestión eficiente de servicios de salud se 
 
 La aplicación tiene como objetivo principal ofrecer una plataforma integral que permita a los usuarios gestionar sus análisis clínicos, recibir resultados de laboratorio de forma rápida y segura, y consultar sus historiales médicos en tiempo real. Además, busca optimizar la comunicación entre laboratorios y pacientes, reduciendo tiempos de espera, minimizando errores humanos y promoviendo una atención médica más personalizada.
 
+![Logo CMC CLINICA 1 (1)](https://github.com/user-attachments/assets/6a2e5549-6fd6-446c-892a-fdc6f66c79fc)
+
 ## Funciones clave de MedicalCenter App:
 
 1. **Laboratorio en línea:**  
