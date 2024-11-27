@@ -1,3 +1,5 @@
+https://github.com/user-attachments/assets/cb72682b-ca54-490f-828f-6ab64901c7ac
+
 # Introduccion
 
 
@@ -69,3 +71,7 @@ Este cronograma está diseñado para permitir un desarrollo ágil, con retroalim
 Con **MedicalCenter App**, buscamos empoderar a los pacientes al brindarles un control total sobre sus datos médicos y simplificar el acceso a servicios de salud de calidad. Nuestra visión es posicionarnos como un aliado estratégico en la modernización de los laboratorios clínicos y en la mejora de la atención médica en la región.
 
 ![Logo CMC CLINICA 1 (1)](https://github.com/user-attachments/assets/6a2e5549-6fd6-446c-892a-fdc6f66c79fc)
+
+
+
+
