@@ -1,4 +1,4 @@
-https://github.com/user-attachments/assets/cb72682b-ca54-490f-828f-6ab64901c7ac
+
 
 # Introduccion
 
