@@ -12,7 +12,11 @@ En la era de la digitalización, la gestión eficiente de servicios de salud se 
 La aplicación tiene como objetivo principal ofrecer una plataforma integral que permita a los usuarios gestionar sus análisis clínicos, recibir resultados de laboratorio de forma rápida y segura, consultar sus historiales médicos en tiempo real y reservar citas online. Además, busca optimizar la comunicación entre laboratorios y pacientes, reduciendo tiempos de espera, minimizando errores humanos y promoviendo una atención médica más personalizada.
 
 
-## Funciones clave de MedicalCenter App:
+## Funciones clave 
+
+![ezgif-2-62f6e08219](https://github.com/user-attachments/assets/529beea8-ea1d-42e7-8743-136e0d101ef7)
+
+de MedicalCenter App:
 
 1. **Laboratorio en línea:**  
 
