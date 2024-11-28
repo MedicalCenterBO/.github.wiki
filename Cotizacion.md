@@ -15,7 +15,8 @@ La aplicación tiene como objetivo principal ofrecer una plataforma integral que
 
 1. **Laboratorio en línea:**  
 
-![image](https://github.com/user-attachments/assets/b9909fc4-2e50-4693-a7ec-6d7084cbb187)
+![Screenshot from 2024-11-28 00-37-48](https://github.com/user-attachments/assets/29f91023-3069-4dfc-8e63-0487dc71d21f)
+
 
    - Solicitud de análisis clínicos directamente desde la app.  
    - Notificaciones sobre el estado de los exámenes (en proceso, finalizados).  
@@ -32,7 +33,8 @@ La aplicación tiene como objetivo principal ofrecer una plataforma integral que
 4. **Pagos por QR**
 
 
-![image](https://github.com/user-attachments/assets/826dcaba-aed3-4ca0-8d51-a41715e671f1)
+![Screenshot from 2024-11-28 00-38-26](https://github.com/user-attachments/assets/000684c9-5cf8-40f7-be6e-6024b3ccc601)
+
 
 
 ## Tentativa de pantalla de inicio.
