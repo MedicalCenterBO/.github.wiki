@@ -10,6 +10,62 @@ En la era de la digitalización, la gestión eficiente de servicios de salud se 
 La aplicación tiene como objetivo principal ofrecer una plataforma integral que permita a los usuarios gestionar sus análisis clínicos, recibir resultados de laboratorio de forma rápida y segura, consultar sus historiales médicos en tiempo real y reservar citas online. Además, busca optimizar la comunicación entre laboratorios y pacientes, reduciendo tiempos de espera, minimizando errores humanos y promoviendo una atención médica más personalizada.
 
 
+### **1. Gestión de Pacientes:**
+- Registro de pacientes (datos personales, antecedentes médicos).
+- Historial de visitas y análisis realizados.
+- Búsqueda y consulta rápida de pacientes.
+
+### **2. Gestión de Órdenes y Resultados:**
+- Creación de órdenes de análisis.
+- Asignación de muestras a laboratorios específicos.
+- Generación de resultados de análisis (manual o automatizado).
+- Envío de resultados por correo electrónico o descarga en línea.
+
+### **3. Gestión de Muestras:**
+- Registro de muestras tomadas (tipo, número de muestra, ubicación).
+- Seguimiento del estado de las muestras (en proceso, completado).
+- Trazabilidad de las muestras (quién las procesó, en qué momento).
+
+### **4. Facturación y Finanzas:**
+- Generación de facturas.
+- Registro de pagos (efectivo, tarjeta, seguros).
+- Integración con sistemas contables.
+
+### **5. Reportes y Estadísticas:**
+- Reportes de resultados de pacientes.
+- Análisis estadístico (número de pruebas realizadas, tiempos de entrega).
+- Indicadores clave de desempeño (KPIs).
+
+### **6. Gestión de Usuarios:**
+- Roles y permisos (administradores, técnicos, recepcionistas, médicos).
+- Control de acceso a información sensible.
+
+### **7. Citas y Agenda:**
+- Sistema de programación de citas para toma de muestras.
+- Recordatorios automáticos por SMS o correo electrónico.
+
+### **8. Portal para Pacientes:**
+- Acceso a resultados en línea.
+- Posibilidad de agendar citas.
+- Consultar historial de análisis y recomendaciones.
+
+
+### 9. Integración con Equipos de Laboratorio: `(Opcional no incluido en el costo)`
+- Interfaz para conectar equipos de análisis clínico y registrar automáticamente los resultados.
+- Compatibilidad con formatos HL7 para interoperabilidad con otros sistemas.
+
+
+### 10. Gestión de Inventarios: `(Opcional no incluido en el costo)` 
+- Control de insumos de laboratorio (reactivos, tubos, materiales desechables).
+- Alertas por stock bajo.
+
+### 11. Conexión con Terceros: `(Opcional no incluido en el costo)`
+- Enlace con aseguradoras o sistemas de salud para cobros automáticos.
+- Portal para que médicos accedan a resultados de sus pacientes.
+
+
+
+
 ## Funciones clave 
 
 ![ezgif-2-62f6e08219](https://github.com/user-attachments/assets/529beea8-ea1d-42e7-8743-136e0d101ef7)
