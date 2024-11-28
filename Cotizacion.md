@@ -38,7 +38,8 @@ de MedicalCenter App:
 4. **Pagos por QR**
 
 
-![Screenshot from 2024-11-28 00-38-26](https://github.com/user-attachments/assets/000684c9-5cf8-40f7-be6e-6024b3ccc601)
+![Group 76179](https://github.com/user-attachments/assets/c88bf897-89f9-4ed7-ac36-f09001dd6fa7)
+
 
 
 
