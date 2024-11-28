@@ -44,7 +44,8 @@ de MedicalCenter App:
 
 ## Tentativa de pantalla de inicio.
 
-![image](https://github.com/user-attachments/assets/4107be1e-8c0b-4ae9-832d-c41fed13a306)
+![Group 76177](https://github.com/user-attachments/assets/b171c019-dc08-4798-8b1d-89ce63d4e745)
+
 
 ## Tiempos
 
