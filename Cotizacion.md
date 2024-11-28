@@ -51,6 +51,15 @@ El desarrollo de **MedicalCenter App** estará dividido en fases estratégicas p
  Mantenimiento mensual     |  1/mes       |    400 $us.  
 
 
+estado|fecha pagar|fecha pago |monto   
+-----|------------|-----------|--------
+  ❌ |01/01/2025  |           | $us.2000 
+  ❌ |01/02/2025  |           | $us.2000
+  ❌ |01/03/2025  |           | $us.2000
+  ❌ |01/04/2025  |           | $us.2000
+  ❌ |01/05/2025  |           | $us.2000
+
+
 
 
 ---
