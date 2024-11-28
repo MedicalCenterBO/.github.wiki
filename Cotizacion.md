@@ -123,7 +123,7 @@ estado|Etapa|fecha pagar|fecha pago |monto
   ❌ | Avance laboratorio   |01/03/2025  |           | $us.2500
   ❌ | Avance App     |01/04/2025  |           | $us.2500
   ❌ | Subir a las tiendas ios-android mas CI/CD   |01/05/2025  |           | $us.2500
-  ❌ | Integracion Ganadero |01/06/2025  |           | $us.2500
+  ❌ | Integracion pasarela de pagos |01/06/2025  |           | $us.2500
   ❌ | Inicio de prueba y busqueda de bugs|01/07/2025  |           | $us.2500
   ❌ |  Mes de lanzamiento    |01/08/2025  |           | $us.2500
 
