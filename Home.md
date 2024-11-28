@@ -1,4 +1,6 @@
-https://github.com/user-attachments/assets/cb72682b-ca54-490f-828f-6ab64901c7ac
+
+![Medical](https://github.com/user-attachments/assets/fc365f73-d766-44fa-bd4a-f5f370757ba1)
+
 
 Por el momento solo hemos tenido una reunion, por lo tanto no es necesario tener un menu de reuniones, temporalmente colocare un video random de youtube hasta completar las tareas.
 
