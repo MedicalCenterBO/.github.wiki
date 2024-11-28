@@ -1,6 +1,5 @@
 
-[MedicalCenter0001-0180.webm](https://github.com/user-attachments/assets/7e77d89b-92cc-4ba4-9944-1f158caca74e)
-
+![ezgif-4-f3678d1776](https://github.com/user-attachments/assets/a8e65a0c-04f1-4f6b-827b-704fd675e829)
 
 
 # Introduccion
