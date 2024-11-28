@@ -45,10 +45,11 @@ El desarrollo de **MedicalCenter App** estará dividido en fases estratégicas p
 
 ### El precio total seria de:
 
-| **Descripcion**           |**Tiempo**    |**Precio** 
-|---------------------------|--------------|--------------
-| Desarrollo de la solucion | 5 meses      |  20000 $us.  
-| Mantenimiento mensual     |  1/mes       |    400 $us.  
+ **Descripcion**           |**Tiempo**    |**Precio** 
+---------------------------|--------------|--------------
+ Desarrollo de la solucion | 5 meses      |  20000 $us.  
+ Mantenimiento mensual     |  1/mes       |    400 $us.  
+
 
 
 
