@@ -9,6 +9,7 @@ En la era de la digitalización, la gestión eficiente de servicios de salud se 
 
 La aplicación tiene como objetivo principal ofrecer una plataforma integral que permita a los usuarios gestionar sus análisis clínicos, recibir resultados de laboratorio de forma rápida y segura, consultar sus historiales médicos en tiempo real y reservar citas online. Además, busca optimizar la comunicación entre laboratorios y pacientes, reduciendo tiempos de espera, minimizando errores humanos y promoviendo una atención médica más personalizada.
 
+#
 
 ### **1. Gestión de Pacientes:**
 - Registro de pacientes (datos personales, antecedentes médicos).
