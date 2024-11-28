@@ -2,6 +2,7 @@
 
 # Introduccion
 
+https://github.com/user-attachments/assets/cb72682b-ca54-490f-828f-6ab64901c7ac
 
 En la era de la digitalización, la gestión eficiente de servicios de salud se ha convertido en una necesidad crucial para mejorar la experiencia de pacientes y profesionales médicos. **MedicalCenter App** surge como una solución innovadora, diseñada específicamente para facilitar el acceso a servicios de laboratorio clínico en línea y la consulta de fichas médicas desde cualquier lugar.
 
