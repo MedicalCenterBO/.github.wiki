@@ -1,5 +1,6 @@
 
-https://github.com/user-attachments/assets/cb72682b-ca54-490f-828f-6ab64901c7ac
+![Medical](https://github.com/user-attachments/assets/baea7a3b-824b-49d1-80b0-fbc53a274c17)
+
 
 
 # Introduccion
