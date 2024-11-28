@@ -20,7 +20,7 @@ de MedicalCenter App:
 
 1. **Laboratorio en línea:**  
 
-![Screenshot from 2024-11-28 00-37-48](https://github.com/user-attachments/assets/29f91023-3069-4dfc-8e63-0487dc71d21f)
+![Group 76178](https://github.com/user-attachments/assets/3b48e248-7f8a-4e50-a99a-6955474463e8)
 
 
    - Solicitud de análisis clínicos directamente desde la app.  
