@@ -1,6 +1,5 @@
 
-![ezgif-4-f3678d1776](https://github.com/user-attachments/assets/a8e65a0c-04f1-4f6b-827b-704fd675e829)
-
+![Medical](https://github.com/user-attachments/assets/465f0e27-8c41-4973-85c2-e40c9a8ba02c)
 
 # Introduccion
 
